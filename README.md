@@ -1,16 +1,15 @@
-## Hi there 👋
+Hi 👋 I'm Tarun  
 
-<!--
-**tarun25-coder/tarun25-coder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Java + DSA Learner  
+💻 Building Real-Time Code Editor  
+📚 Solving DSA daily  
 
-Here are some ideas to get you started:
+🔥 Current Focus:  
+- Data Structures & Algorithms  
+- Backend Development  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📌 Featured Projects:  
+- Real-time Code Editor (Live)  
+- Java DSA Journey  
+
+📫 Connect: [****](https://www.linkedin.com/in/tarun-s-eng)
