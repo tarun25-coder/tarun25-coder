@@ -2,8 +2,8 @@
 
 Hi, I'm Tarun  
 
-🚀 Aspiring Software Engineer | Java, DSA & AI/ML  
-🎓 Information Science Student  
+🚀 Aspiring Software Engineer | Java, DSA & AI/ML | 
+🎓 Information Science and Engineering Student  
 
 💡 Experienced in building real-world projects in AI/ML and system-level programming  
 🤖 Completed AI/ML Internship with hands-on research and model implementation  
