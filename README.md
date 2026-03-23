@@ -11,7 +11,8 @@ Hi, I'm Tarun
 🎯 Currently focused on:
 - Data Structures & Algorithms  
 - Backend Development  
-- Machine Learning  
+- Machine Learning
+- Problem Solving
 
 📍 Karnataka, India  
 
