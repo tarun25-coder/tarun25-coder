@@ -1,62 +1,71 @@
-## 👋 About Me
+# 👋 Hi, I'm Tarun
 
-Hi, I'm Tarun  
+🚀 **Aspiring Software Engineer | Java | DSA | AI/ML Enthusiast**
+🎓 Information Science & Engineering Student | India
 
-🚀 Aspiring Software Engineer | Java, DSA & AI/ML | 
-🎓 Information Science and Engineering Student  
+## 🔥 About Me
 
-💡 Experienced in building real-world projects in AI/ML and system-level programming  
-🤖 Completed AI/ML Internship with hands-on research and model implementation  
+💡 Passionate about building strong fundamentals in **Software Engineering & AI**
+
+🤖 Completed an **AI/ML Internship at Owl AI**, where I:
+
+* Explored real-world AI/ML workflows
+* Reproduced research paper results
+* Compared LLMs like ChatGPT, Gemini & DeepSeek
 
 🎯 Currently focused on:
-- Data Structures & Algorithms  
-- Backend Development  
-- Machine Learning
-- Problem Solving
 
-📍 Karnataka, India  
+* 📌 Data Structures & Algorithms
+* ⚙️ Backend Development (Java)
+* 🤖 Machine Learning
+* 🧠 Problem Solving
 
-## 🛠️ Skills
 
-### 💻 Programming Languages
-- Java  
-- Python  
-- C  
-- SQL  
+## 🛠️ Tech Stack
 
-### 🧠 Core Computer Science
-- Data Structures & Algorithms  
-- Object-Oriented Programming (OOP)  
-- DBMS  
-- Operating Systems  
+💻 **Languages**
+Java | Python | C | SQL
 
-### 🤖 AI/ML
-- TensorFlow  
-- OpenCV  
-- NumPy, Pandas  
-- Machine Learning Fundamentals  
+🧠 **Core CS Concepts**
+Data Structures & Algorithms
+Object-Oriented Programming
+DBMS | Operating Systems
 
-### ⚙️ Tools & Platforms
-- Git & GitHub  
-- VS Code  
-- Jupyter Notebook  
-- Google Colab  
+🤖 **AI/ML**
+TensorFlow | OpenCV
+NumPy | Pandas
 
-### 📊 Analytics
-- Power BI  
-- Tableau
-- ## 💼 Experience
+⚙️ **Tools & Platforms**
+Git | GitHub | VS Code
+Jupyter Notebook | Google Colab
 
-### AI/ML Intern – Owl AI
-- Explored AI/ML industry trends and roles  
-- Compared LLMs like ChatGPT, Gemini, DeepSeek  
-- Reproduced ML research paper results
-- ## 🏆 Achievements
+📊 **Analytics**
+Power BI | Tableau
 
-- 🥇 1st Prize – Bug Bounty Challenge (TechZone Nationals 2K25)  
-- 🎯 Main Coordinator – HACKYUGMA 1.0 Hackathon  
-- 🎤 Event Coordinator – Techazone Nationals  
-- 💻 Participant – IEEE Hackathon & MONAITHON  
+---
+
+## 📈 Current Focus
+
+🚀 Practicing DSA daily to strengthen problem-solving
+☁️ Learning Backend + Cloud fundamentals
+🤖 Exploring real-world AI applications
+
+---
+
+## 🏆 Achievements
+
+🥇 1st Prize – Bug Bounty (TechZone Nationals 2K25)
+🎯 Main Coordinator – HACKYUGMA 1.0 Hackathon
+🎤 Event Coordinator – Techazone Nationals
+💻 Participated in IEEE Hackathon & MONAITHON
+
+
+📍 Karnataka, India
+📧 Email: [tarunstaruns94@gmail.com]
+
+
+⭐ *Focused on consistency, growth, and becoming a top software engineer.*
+
 
 📫 Connect: [****](https://www.linkedin.com/in/tarun-s-eng)
 
