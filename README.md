@@ -14,7 +14,8 @@
 
 ## About me
 
-I'm a software engineering aspirant from Bengaluru, India, building a strong foundation in Java, DSA, and AI/ML. I believe in **learning with curiosity** — every problem I solve gets documented so beginners can follow along.
+I’m an aspiring Software Engineer from Bengaluru, India, focused on Java, DSA, and AI/ML.
+I learn with curiosity, solve problems consistently, and share my journey to help others grow.
 
 Long-term vision: Cloud, AI, and DevOps engineering.
 
