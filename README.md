@@ -14,7 +14,7 @@
 
 ## About me
 
-I'm a software engineering aspirant from Bengaluru, India, building a strong foundation in Java, DSA, and AI/ML. I believe in **learning in public** — every problem I solve gets documented so beginners can follow along.
+I'm a software engineering aspirant from Bengaluru, India, building a strong foundation in Java, DSA, and AI/ML. I believe in **learning with curiosity** — every problem I solve gets documented so beginners can follow along.
 
 Long-term vision: Cloud, AI, and DevOps engineering.
 
@@ -71,9 +71,9 @@ Long-term vision: Cloud, AI, and DevOps engineering.
 ## Featured projects
 
 ### [Registry-Editor-MRU-Cleaner](https://github.com/tarun25-coder/Registry-Editor-MRU-Cleaner)
-A Windows utility tool to clean Most Recently Used (MRU) entries from the Registry Editor — improving privacy and system hygiene.
+A Windows utility tool written in C to clean Most Recently Used (MRU) entries from the Registry Editor — improving privacy and system hygiene.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black)
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat&logo=windows&logoColor=white)
 ![Registry](https://img.shields.io/badge/Registry-Cleaner-gray?style=flat)
 
@@ -116,15 +116,11 @@ Interactive single-page web app — visual Git diagrams, terminal simulator, and
 
 [![Tarun's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=tarun25-coder&theme=react-dark&hide_border=true&area=true)](https://github.com/tarun25-coder)
 
-### GitHub trophies
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=tarun25-coder&theme=algolia&no-frame=true&margin-w=4&row=2&column=3)](https://github.com/tarun25-coder)
-
----
 
 ## Coding profiles
 
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)]((https://leetcode.com/u/tarunstaruns94/))
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/tarunstaruns94/)
+
 ---
 
 ## Connect with me
